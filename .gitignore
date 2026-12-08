@@ -1,0 +1,26 @@
+.env
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+*.pyc
+evaluations/runs/
+*.log
+scratch_*.py
+
+node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/.env
+*.tsbuildinfo
+
+# Local database (members/bookings/sessions/alert audit)
+data/saathi.db*
+
+# DB exports (contain member data)
+exports/
+
+# Lab partner service database
+data/lab_partner.db*
